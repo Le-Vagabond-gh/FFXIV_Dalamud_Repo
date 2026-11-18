@@ -18,7 +18,7 @@
     "DownloadLinkUpdate": "https://github.com/Le-Vagabond-gh/FFXIV_YABOT/releases/download/v20261115141542-f267a27/yabot-v20261115141542-f267a27-full.zip",
     "DownloadLinkTesting": "https://github.com/Le-Vagabond-gh/FFXIV_YABOT/releases/download/v20261115141542-f267a27/yabot-v20261115141542-f267a27-full.zip",
     "LastUpdate": 1794752146,
-    "DownloadCount": 162,
+    "DownloadCount": 178,
     "Changelog": "- feat: zone titles picks the PvP zones for the Makai title and restores the previous title\n- refactor: recategorize features, add gearsets & titles category\n- refactor: main window categories can be extended by a partial\n- feat: search results grouped by category",
     "IsHide": false,
     "IsTestingExclusive": false
@@ -42,7 +42,7 @@
     "DownloadLinkUpdate": "https://github.com/Le-Vagabond-gh/ffxiv_aetherradar/releases/download/v20260930161347-9dad7e1/aetherradar-v20260930161347-9dad7e1-full.zip",
     "DownloadLinkTesting": "https://github.com/Le-Vagabond-gh/ffxiv_aetherradar/releases/download/v20260930161347-9dad7e1/aetherradar-v20260930161347-9dad7e1-full.zip",
     "LastUpdate": 1790784830,
-    "DownloadCount": 398,
+    "DownloadCount": 423,
     "Changelog": "- Use shared plugin-release workflow from FFXIV_Dalamud_Repo",
     "IsHide": false,
     "IsTestingExclusive": false
@@ -66,7 +66,7 @@
     "DownloadLinkUpdate": "https://github.com/Le-Vagabond-gh/ffxiv_dutychecklist/releases/download/v20260930161347-df31429/dutychecklist-v20260930161347-df31429-full.zip",
     "DownloadLinkTesting": "https://github.com/Le-Vagabond-gh/ffxiv_dutychecklist/releases/download/v20260930161347-df31429/dutychecklist-v20260930161347-df31429-full.zip",
     "LastUpdate": 1790784834,
-    "DownloadCount": 20,
+    "DownloadCount": 21,
     "Changelog": "- Use shared plugin-release workflow from FFXIV_Dalamud_Repo",
     "IsHide": false,
     "IsTestingExclusive": false
@@ -107,7 +107,7 @@
     "Author": "Le Vagabond",
     "Name": "Eloi",
     "InternalName": "Eloi",
-    "AssemblyVersion": "1.14.0.0",
+    "AssemblyVersion": "1.15.0.0",
     "Description": "Automates market board penny pinching. Fork of Dagobert by SHOEGAZEssb with extra options; imports your existing Dagobert settings on first run.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/Le-Vagabond-gh/ffxiv_eloi",
@@ -121,12 +121,12 @@
     "LoadPriority": 0,
     "Punchline": "Tells the king his prices are on backwards",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://github.com/Le-Vagabond-gh/ffxiv_eloi/releases/download/v20261113084905-adb575e/Eloi-v20261113084905-adb575e-full.zip",
-    "DownloadLinkUpdate": "https://github.com/Le-Vagabond-gh/ffxiv_eloi/releases/download/v20261113084905-adb575e/Eloi-v20261113084905-adb575e-full.zip",
-    "DownloadLinkTesting": "https://github.com/Le-Vagabond-gh/ffxiv_eloi/releases/download/v20261113084905-adb575e/Eloi-v20261113084905-adb575e-full.zip",
-    "LastUpdate": 1794559748,
+    "DownloadLinkInstall": "https://github.com/Le-Vagabond-gh/ffxiv_eloi/releases/download/v20261118170130-9012324/Eloi-v20261118170130-9012324-full.zip",
+    "DownloadLinkUpdate": "https://github.com/Le-Vagabond-gh/ffxiv_eloi/releases/download/v20261118170130-9012324/Eloi-v20261118170130-9012324-full.zip",
+    "DownloadLinkTesting": "https://github.com/Le-Vagabond-gh/ffxiv_eloi/releases/download/v20261118170130-9012324/Eloi-v20261118170130-9012324-full.zip",
+    "LastUpdate": 1795021294,
     "DownloadCount": 20,
-    "Changelog": "- Add Universalis price source, pinch log window and marketplace-only rules\n- Update ECommons to build against the current Dalamud",
+    "Changelog": "- Price stacks against marketplace listings of a minimum size",
     "IsHide": false,
     "IsTestingExclusive": false
   }
